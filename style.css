@@ -28,3 +28,7 @@ h1 {
 a {
   color: #ffb000;
 }
+
+p {
+  max-width: 70ch;
+}
